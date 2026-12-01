@@ -6,8 +6,8 @@ Drop a song on the window and the voice comes forward from the band while it pla
 Click once to hear the whole song again and compare.
 
 This program is the working proof for the article
-*How Human Hearing Really Works – The Physics of Sound* by Adam Krulčić.
-Before you spend time on the theory, spend one minute with this program.
+*How Human Hearing Really Works – The Physics of Sound* by Adam Krulčić
+([doi.org/10.5281/zenodo.24704428](https://doi.org/10.5281/zenodo.24704428)).
 
 ## The rule
 
